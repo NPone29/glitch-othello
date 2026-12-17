@@ -21,4 +21,5 @@ Utile pour prog/
 *.pyo
 *.pyd
 *.exe
-Documentation/
+Documentation/*
+!Documentation/doc.md

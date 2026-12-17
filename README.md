@@ -3,7 +3,7 @@
 Welcome to our Othello game project!
 This project was developed from scratch as part of our exam assignment.
 
-**Note:** this repository was recreated to publish a clean version of the project. It contains a single initial commit, so the earlier development history is not included here.
+**Note:** this repository was recreated to publish a clean version of the project. The earlier development history is not included here.
 
 ## Authors
 
@@ -26,7 +26,7 @@ You can install our .exe file in two different ways:
 - Open the CMD.
 - Run the following command to download the executable:
 ```
-curl -L -o RELEASE.Othello.1.2.0.exe https://github.com/NPone29/glitch-othello/releases/download/V1.2/RELEASE.Othello.1.2.0.exe
+curl -L -o RELEASE.Othello.1.2.1.exe https://github.com/NPone29/glitch-othello/releases/download/V1.2/RELEASE.Othello.1.2.1.exe
 ```
 #### Installation by downloading the file
 - Click on our release link: https://github.com/NPone29/glitch-othello/releases
@@ -67,11 +67,7 @@ If you have trouble installing pygame or the terminal shows an error, here are a
 
 Tkinter:
 
-Install Tkinter with:
-
-```bash
-pip install tkinter
-```
+Tkinter is included with Python on Windows, so there is nothing to install.
 
 Pillow:
 
@@ -97,7 +93,6 @@ python main.py
 Please note that our documentation was written in French. Please use a translator to understand the documentation if you do not speak French.
 
 - [click here](/Documentation/doc.md) to view the documentation in MD format
-- [click here](/Documentation/Documentation%20Othello%20NPone29%20et%20pj43svh.pdf) to view the documentation in PDF format
 
 ### Enjoy playing our Othello game!
 
